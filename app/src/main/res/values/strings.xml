@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">নোডঅডিট</string>
+    <string name="app_subtitle">P2P এআই ডিসিশন ও ঝুঁকি অডিট স্যুট</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_architecture">ল্যাব</string>
+    <string name="nav_checklist">চেকলিস্ট</string>
+    <string name="nav_calculator">হিসাব</string>
+    <string name="nav_tools">টুলস</string>
+    <string name="action_toggle_theme">থিম পরিবর্তন করুন</string>
+    <string name="action_share_report">রিপোর্ট এক্সপোর্ট</string>
+    <string name="action_about">অ্যাপ সম্পর্কে</string>
+    <string name="action_reset">রিসেট</string>
+    <string name="action_compare">তুলনা</string>
+    <string name="action_profiles">প্রোফাইল</string>
+    <string name="action_search">অনুসন্ধান</string>
+    <string name="cd_hero_banner">P2P ডিস্ট্রিবিউটেড কম্পিউট নেটওয়ার্ক চিত্র</string>
+    <string name="cd_pipeline_illustration">সিকোয়েনশিয়াল নোড পাইপলাইন চিত্র</string>
+    <string name="share_chooser_title">অডিট রিপোর্ট শেয়ার করুন</string>
+    <string name="share_pdf_chooser_title">PDF রিপোর্ট শেয়ার করুন</string>
+    <string name="share_md_chooser_title">Markdown রিপোর্ট শেয়ার করুন</string>
+    <string name="share_csv_chooser_title">CSV স্প্রেডশিট শেয়ার করুন</string>
+    <string name="share_backup_chooser_title">JSON ব্যাকআপ শেয়ার করুন</string>
+</resources>

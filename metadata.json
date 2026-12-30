@@ -1,0 +1,6 @@
+{
+  "name": "নোডঅডিট",
+  "description": "P2P ডিস্ট্রিবিউটেড এআই কম্পিউট নেটওয়ার্কের আর্কিটেকচারাল দুর্বলতা বিশ্লেষণ, পাইপলাইন সিমুলেটর, ঝুঁকি যাচাই চেকলিস্ট এবং বিদ্যুৎ খরচ ক্যালকুলেটর।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
